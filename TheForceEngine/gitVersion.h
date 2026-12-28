@@ -1,3 +1,1 @@
-const char c_gitVersion[] = R"(
-1.22.420
-)";
+const char c_gitVersion[] = R"(1.30.100)";
